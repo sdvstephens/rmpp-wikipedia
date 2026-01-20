@@ -11,10 +11,10 @@ This project brings the entire Wikipedia archive to the reMarkable Paper Pro, ac
 **In Development** — Backend working, UI written, launcher integration pending.
 
 ### What Works
-- ✅ kiwix-serve running on Paper Pro (aarch64 binary)
-- ✅ Simple English Wikipedia loaded (275,873 articles)
-- ✅ QML UI with search, article rendering, navigation
-- ⏳ Launcher integration (need .qmd hack or gesture trigger)
+-  kiwix-serve running on Paper Pro (aarch64 binary)
+-  Simple English Wikipedia loaded (275,873 articles)
+-  QML UI with search, article rendering, navigation
+-  Launcher integration (need .qmd hack or gesture trigger)
 
 ## Requirements
 
