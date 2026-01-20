@@ -1,0 +1,8 @@
+{
+    "id": "net.rmpp.wikipedia",
+    "name": "Wikipedia",
+    "loadsBackend": false,
+    "entry": "entry.qml",
+    "canHaveMultipleFrontends": false,
+    "supportsScaling": true
+}

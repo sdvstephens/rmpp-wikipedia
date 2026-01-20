@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Binaries (download separately)
+src/zimserver/kiwix-serve
+*.zim
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+
+# Logs
+*.log
