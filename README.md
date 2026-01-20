@@ -8,7 +8,7 @@ This project brings the entire Wikipedia archive to the reMarkable Paper Pro, ac
 
 ## Status
 
-🚧 **In Development** — Backend working, UI written, launcher integration pending.
+**In Development** — Backend working, UI written, launcher integration pending.
 
 ### What Works
 - ✅ kiwix-serve running on Paper Pro (aarch64 binary)
